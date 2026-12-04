@@ -1,3 +1,3 @@
-litellm==1.109.1
+litellm==1.111.0
 aiohttp
 asyncpg>=0.31.0
